@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportyTrader - Pronostics Sportifs &amp; Cotes</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <span><i class="fa fa-trophy"></i> Les meilleures cotes &amp; pronostics sportifs gratuits</span>
+      <div class="top-bar__links">
+        <a href="#">Blog</a>
+        <a href="#">Forum</a>
+        <a href="#">App Mobile</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon"><i class="fa fa-futbol"></i></span>
+        <span class="logo__text">Sporty<span class="logo__accent">Trader</span></span>
+      </a>
+
+      <nav class="nav">
+        <a href="#" class="nav__link active">Pronostics</a>
+        <a href="#" class="nav__link">Cotes</a>
+        <a href="#" class="nav__link">Tipsters</a>
+        <a href="#" class="nav__link">Bonus</a>
+        <a href="#" class="nav__link">Actualités</a>
+        <a href="#" class="nav__link">Résultats</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-selector">
+          <img src="https://flagcdn.com/16x12/fr.png" alt="FR" />
+          <span>FR</span>
+          <i class="fa fa-chevron-down"></i>
+        </div>
+        <button class="btn btn--outline">Connexion</button>
+        <button class="btn btn--primary">S'inscrire</button>
+      </div>
+
+      <button class="hamburger" id="hamburger"><i class="fa fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- SPORTS NAV -->
+  <div class="sports-nav">
+    <div class="container">
+      <div class="sports-nav__list">
+        <a href="#" class="sport-item active">
+          <i class="fa fa-futbol"></i>
+          <span>Football</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-basketball-ball"></i>
+          <span>Basketball</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-table-tennis-paddle-ball"></i>
+          <span>Tennis</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-baseball"></i>
+          <span>Baseball</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-hockey-puck"></i>
+          <span>Hockey</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-football"></i>
+          <span>Américain</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-golf-ball-tee"></i>
+          <span>Golf</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-volleyball"></i>
+          <span>Volley</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-gamepad"></i>
+          <span>eSports</span>
+        </a>
+        <a href="#" class="sport-item">
+          <i class="fa fa-circle-dot"></i>
+          <span>MMA / UFC</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+    <div class="container main__grid">
+
+      <!-- LEFT COLUMN -->
+      <section class="content">
+
+        <!-- FILTER TABS -->
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="today">Aujourd'hui <span class="badge">12</span></button>
+          <button class="filter-tab" data-filter="tomorrow">Demain <span class="badge">8</span></button>
+          <button class="filter-tab" data-filter="weekend">Weekend <span class="badge">21</span></button>
+          <button class="filter-tab" data-filter="live"><span class="live-dot"></span> Live <span class="badge badge--live">3</span></button>
+        </div>
+
+        <!-- LEAGUE HEADER -->
+        <div class="league-header">
+          <div class="league-header__left">
+            <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/f/f3/Logo_UEFA_Champions_League.svg/120px-Logo_UEFA_Champions_League.svg.png" alt="UCL" class="league-logo" />
+            <div>
+              <div class="league-name">UEFA Champions League</div>
+              <div class="league-country"><img src="https://flagcdn.com/16x12/eu.png" alt="EU" /> Europe</div>
+            </div>
+          </div>
+          <a href="#" class="league-header__all">Tous les matchs <i class="fa fa-chevron-right"></i></a>
+        </div>
+
+        <!-- MATCH CARDS -->
+        <div class="match-list">
+
+          <!-- Match 1 -->
+          <div class="match-card">
+            <div class="match-card__header">
+              <span class="match-date"><i class="fa fa-clock"></i> Aujourd'hui, 21:00</span>
+              <span class="match-status">J8</span>
+            </div>
+            <div class="match-card__body">
+              <div class="match-teams">
+                <div class="team">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b8/Manchester_City_FC_logo.svg/80px-Manchester_City_FC_logo.svg.png" alt="Man City" class="team-logo" />
+                  <span class="team-name">Manchester City</span>
+                </div>
+                <div class="match-score">
+                  <span class="score-vs">VS</span>
+                  <div class="prediction-badge prediction-badge--1">1</div>
+                </div>
+                <div class="team team--right">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/7/70/Logo_AS_Roma.svg/80px-Logo_AS_Roma.svg.png" alt="AS Roma" class="team-logo" />
+                  <span class="team-name">AS Roma</span>
+                </div>
+              </div>
+              <div class="match-odds">
+                <div class="odd odd--active">
+                  <span class="odd__label">1</span>
+                  <span class="odd__value">1.65</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">N</span>
+                  <span class="odd__value">3.90</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">2</span>
+                  <span class="odd__value">4.50</span>
+                </div>
+              </div>
+            </div>
+            <div class="match-card__footer">
+              <div class="confidence">
+                <span>Confiance</span>
+                <div class="confidence-bar">
+                  <div class="confidence-fill" style="width: 78%"></div>
+                </div>
+                <span class="confidence-pct">78%</span>
+              </div>
+              <a href="#" class="btn btn--sm btn--primary">Voir le pronostic</a>
+            </div>
+          </div>
+
+          <!-- Match 2 -->
+          <div class="match-card">
+            <div class="match-card__header">
+              <span class="match-date"><i class="fa fa-clock"></i> Aujourd'hui, 18:45</span>
+              <span class="match-status">J8</span>
+            </div>
+            <div class="match-card__body">
+              <div class="match-teams">
+                <div class="team">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/4/42/FC_Bayern_Mu%CC%88nchen_logo.svg/80px-FC_Bayern_Mu%CC%88nchen_logo.svg.png" alt="Bayern" class="team-logo" />
+                  <span class="team-name">Bayern Munich</span>
+                </div>
+                <div class="match-score">
+                  <span class="score-vs">VS</span>
+                  <div class="prediction-badge prediction-badge--1">1</div>
+                </div>
+                <div class="team team--right">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a7/Paris_Saint-Germain_F.C..svg/80px-Paris_Saint-Germain_F.C..svg.png" alt="PSG" class="team-logo" />
+                  <span class="team-name">Paris SG</span>
+                </div>
+              </div>
+              <div class="match-odds">
+                <div class="odd odd--active">
+                  <span class="odd__label">1</span>
+                  <span class="odd__value">2.10</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">N</span>
+                  <span class="odd__value">3.40</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">2</span>
+                  <span class="odd__value">3.20</span>
+                </div>
+              </div>
+            </div>
+            <div class="match-card__footer">
+              <div class="confidence">
+                <span>Confiance</span>
+                <div class="confidence-bar">
+                  <div class="confidence-fill" style="width: 62%"></div>
+                </div>
+                <span class="confidence-pct">62%</span>
+              </div>
+              <a href="#" class="btn btn--sm btn--primary">Voir le pronostic</a>
+            </div>
+          </div>
+
+          <!-- Match 3 LIVE -->
+          <div class="match-card match-card--live">
+            <div class="match-card__header">
+              <span class="match-date live-badge"><span class="live-dot"></span> LIVE — 67'</span>
+              <span class="match-status">J8</span>
+            </div>
+            <div class="match-card__body">
+              <div class="match-teams">
+                <div class="team">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/b/be/Logo_FC_Barcelona.svg/80px-Logo_FC_Barcelona.svg.png" alt="Barcelone" class="team-logo" />
+                  <span class="team-name">FC Barcelone</span>
+                </div>
+                <div class="match-score">
+                  <div class="live-score">2 - 1</div>
+                </div>
+                <div class="team team--right">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/3/38/Real_Madrid_CF_logo.svg/80px-Real_Madrid_CF_logo.svg.png" alt="Real Madrid" class="team-logo" />
+                  <span class="team-name">Real Madrid</span>
+                </div>
+              </div>
+              <div class="match-odds">
+                <div class="odd odd--active">
+                  <span class="odd__label">1</span>
+                  <span class="odd__value">1.45</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">N</span>
+                  <span class="odd__value">4.20</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">2</span>
+                  <span class="odd__value">6.00</span>
+                </div>
+              </div>
+            </div>
+            <div class="match-card__footer">
+              <div class="confidence">
+                <span>Confiance</span>
+                <div class="confidence-bar">
+                  <div class="confidence-fill confidence-fill--high" style="width: 85%"></div>
+                </div>
+                <span class="confidence-pct">85%</span>
+              </div>
+              <a href="#" class="btn btn--sm btn--primary">Voir le pronostic</a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- LEAGUE 2: LIGUE 1 -->
+        <div class="league-header" style="margin-top: 2rem;">
+          <div class="league-header__left">
+            <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/e/e5/Logo_Ligue_1_2024.svg/120px-Logo_Ligue_1_2024.svg.png" alt="Ligue 1" class="league-logo" />
+            <div>
+              <div class="league-name">Ligue 1 McDonald's</div>
+              <div class="league-country"><img src="https://flagcdn.com/16x12/fr.png" alt="FR" /> France</div>
+            </div>
+          </div>
+          <a href="#" class="league-header__all">Tous les matchs <i class="fa fa-chevron-right"></i></a>
+        </div>
+
+        <div class="match-list">
+          <div class="match-card">
+            <div class="match-card__header">
+              <span class="match-date"><i class="fa fa-clock"></i> Demain, 17:00</span>
+              <span class="match-status">J12</span>
+            </div>
+            <div class="match-card__body">
+              <div class="match-teams">
+                <div class="team">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/a/a7/Paris_Saint-Germain_F.C..svg/80px-Paris_Saint-Germain_F.C..svg.png" alt="PSG" class="team-logo" />
+                  <span class="team-name">Paris SG</span>
+                </div>
+                <div class="match-score">
+                  <span class="score-vs">VS</span>
+                  <div class="prediction-badge prediction-badge--1">1</div>
+                </div>
+                <div class="team team--right">
+                  <img src="https://upload.wikimedia.org/wikipedia/fr/thumb/8/80/Olympique_de_Marseille_logo.svg/80px-Olympique_de_Marseille_logo.svg.png" alt="OM" class="team-logo" />
+                  <span class="team-name">Olympique Marseille</span>
+                </div>
+              </div>
+              <div class="match-odds">
+                <div class="odd odd--active">
+                  <span class="odd__label">1</span>
+                  <span class="odd__value">1.55</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">N</span>
+                  <span class="odd__value">4.00</span>
+                </div>
+                <div class="odd">
+                  <span class="odd__label">2</span>
+                  <span class="odd__value">5.50</span>
+                </div>
+              </div>
+            </div>
+            <div class="match-card__footer">
+              <div class="confidence">
+                <span>Confiance</span>
+                <div class="confidence-bar">
+                  <div class="confidence-fill" style="width: 71%"></div>
+                </div>
+                <span class="confidence-pct">71%</span>
+              </div>
+              <a href="#" class="btn btn--sm btn--primary">Voir le pronostic</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- STATS BANNER -->
+        <div class="stats-banner">
+          <div class="stat-item">
+            <div class="stat-value">+2800</div>
+            <div class="stat-label">Pronostics / mois</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-value">58%</div>
+            <div class="stat-label">Taux de réussite</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-value">+150k</div>
+            <div class="stat-label">Membres actifs</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-value">40+</div>
+            <div class="stat-label">Sports couverts</div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+
+        <!-- TOP BOOKMAKERS -->
+        <div class="widget">
+          <h3 class="widget__title"><i class="fa fa-star"></i> Top Bookmakers</h3>
+          <div class="bookmaker-list">
+            <div class="bookmaker-item">
+              <span class="bookmaker-rank">#1</span>
+              <div class="bookmaker-info">
+                <div class="bookmaker-name">Betclic</div>
+                <div class="bookmaker-bonus">Jusqu'à 200€ offerts</div>
+              </div>
+              <a href="#" class="btn btn--sm btn--orange">Voir l'offre</a>
+            </div>
+            <div class="bookmaker-item">
+              <span class="bookmaker-rank">#2</span>
+              <div class="bookmaker-info">
+                <div class="bookmaker-name">Unibet</div>
+                <div class="bookmaker-bonus">100€ remboursés</div>
+              </div>
+              <a href="#" class="btn btn--sm btn--orange">Voir l'offre</a>
+            </div>
+            <div class="bookmaker-item">
+              <span class="bookmaker-rank">#3</span>
+              <div class="bookmaker-info">
+                <div class="bookmaker-name">Winamax</div>
+                <div class="bookmaker-bonus">250€ de bonus</div>
+              </div>
+              <a href="#" class="btn btn--sm btn--orange">Voir l'offre</a>
+            </div>
+            <div class="bookmaker-item">
+              <span class="bookmaker-rank">#4</span>
+              <div class="bookmaker-info">
+                <div class="bookmaker-name">PMU</div>
+                <div class="bookmaker-bonus">100€ offerts</div>
+              </div>
+              <a href="#" class="btn btn--sm btn--orange">Voir l'offre</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TOP TIPSTERS -->
+        <div class="widget">
+          <h3 class="widget__title"><i class="fa fa-medal"></i> Top Tipsters</h3>
+          <div class="tipster-list">
+            <div class="tipster-item">
+              <span class="tipster-rank gold">1</span>
+              <div class="tipster-avatar">MK</div>
+              <div class="tipster-info">
+                <div class="tipster-name">MasterKing</div>
+                <div class="tipster-record">47W / 12L</div>
+              </div>
+              <div class="tipster-roi roi--positive">+24.3%</div>
+            </div>
+            <div class="tipster-item">
+              <span class="tipster-rank silver">2</span>
+              <div class="tipster-avatar">BP</div>
+              <div class="tipster-info">
+                <div class="tipster-name">BetPro99</div>
+                <div class="tipster-record">38W / 10L</div>
+              </div>
+              <div class="tipster-roi roi--positive">+18.7%</div>
+            </div>
+            <div class="tipster-item">
+              <span class="tipster-rank bronze">3</span>
+              <div class="tipster-avatar">GX</div>
+              <div class="tipster-info">
+                <div class="tipster-name">GoalXpert</div>
+                <div class="tipster-record">31W / 9L</div>
+              </div>
+              <div class="tipster-roi roi--positive">+15.2%</div>
+            </div>
+            <div class="tipster-item">
+              <span class="tipster-rank">4</span>
+              <div class="tipster-avatar">FT</div>
+              <div class="tipster-info">
+                <div class="tipster-name">FootTips</div>
+                <div class="tipster-record">28W / 11L</div>
+              </div>
+              <div class="tipster-roi roi--positive">+11.0%</div>
+            </div>
+          </div>
+          <a href="#" class="widget__more">Voir tous les tipsters <i class="fa fa-arrow-right"></i></a>
+        </div>
+
+        <!-- LATEST NEWS -->
+        <div class="widget">
+          <h3 class="widget__title"><i class="fa fa-newspaper"></i> Dernières Actualités</h3>
+          <div class="news-list">
+            <a href="#" class="news-item">
+              <div class="news-item__img">
+                <img src="https://via.placeholder.com/60x45/1e2d4a/ffffff?text=UCL" alt="news" />
+              </div>
+              <div class="news-item__content">
+                <div class="news-item__title">Résultats UCL : le bilan de la 7e journée</div>
+                <div class="news-item__date"><i class="fa fa-clock"></i> il y a 2h</div>
+              </div>
+            </a>
+            <a href="#" class="news-item">
+              <div class="news-item__img">
+                <img src="https://via.placeholder.com/60x45/1e2d4a/ffffff?text=L1" alt="news" />
+              </div>
+              <div class="news-item__content">
+                <div class="news-item__title">Ligue 1 : Le PSG reprend la tête du championnat</div>
+                <div class="news-item__date"><i class="fa fa-clock"></i> il y a 5h</div>
+              </div>
+            </a>
+            <a href="#" class="news-item">
+              <div class="news-item__img">
+                <img src="https://via.placeholder.com/60x45/1e2d4a/ffffff?text=NBA" alt="news" />
+              </div>
+              <div class="news-item__content">
+                <div class="news-item__title">NBA : Les Lakers s'imposent face aux Celtics</div>
+                <div class="news-item__date"><i class="fa fa-clock"></i> il y a 8h</div>
+              </div>
+            </a>
+          </div>
+          <a href="#" class="widget__more">Toutes les actualités <i class="fa fa-arrow-right"></i></a>
+        </div>
+
+        <!-- PROMO WIDGET -->
+        <div class="widget widget--promo">
+          <div class="promo-badge">EXCLUSIF</div>
+          <h4 class="promo-title">Rejoignez +150 000 parieurs</h4>
+          <p class="promo-desc">Accédez aux pronostics premium, aux analyses détaillées et aux conseils de nos meilleurs tipsters.</p>
+          <a href="#" class="btn btn--primary btn--full">Créer un compte gratuit</a>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <!-- FOOTER TOP -->
+  <div class="footer-top">
+    <div class="container footer-top__inner">
+      <div class="footer-col">
+        <a href="#" class="logo logo--footer">
+          <span class="logo__icon"><i class="fa fa-futbol"></i></span>
+          <span class="logo__text">Sporty<span class="logo__accent">Trader</span></span>
+        </a>
+        <p class="footer-desc">Le site de référence pour les pronostics sportifs, les meilleures cotes et les analyses de matchs.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Sports</h4>
+        <ul class="footer-links">
+          <li><a href="#">Pronostics Football</a></li>
+          <li><a href="#">Pronostics Basketball</a></li>
+          <li><a href="#">Pronostics Tennis</a></li>
+          <li><a href="#">Pronostics Hockey</a></li>
+          <li><a href="#">Pronostics Rugby</a></li>
+          <li><a href="#">Pronostics eSports</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Compétitions</h4>
+        <ul class="footer-links">
+          <li><a href="#">Champions League</a></li>
+          <li><a href="#">Ligue 1</a></li>
+          <li><a href="#">Premier League</a></li>
+          <li><a href="#">La Liga</a></li>
+          <li><a href="#">Bundesliga</a></li>
+          <li><a href="#">Serie A</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">À propos</h4>
+        <ul class="footer-links">
+          <li><a href="#">Qui sommes-nous ?</a></li>
+          <li><a href="#">Nos Tipsters</a></li>
+          <li><a href="#">Devenir Tipster</a></li>
+          <li><a href="#">Partenaires</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col__title">Légal</h4>
+        <ul class="footer-links">
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">CGU</a></li>
+          <li><a href="#">Confidentialité</a></li>
+          <li><a href="#">Jeu responsable</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER BOTTOM -->
+  <footer class="footer-bottom">
+    <div class="container footer-bottom__inner">
+      <span>&copy; 2025 SportyTrader. Tous droits réservés. Les paris sportifs comportent des risques — jouez responsable. +18 uniquement.</span>
+      <div class="age-badge">18+</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
